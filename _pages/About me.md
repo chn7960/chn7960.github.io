@@ -9,7 +9,8 @@ author_profile: true
 ---
 ## PROFESSIONAL EMPLOYMENT
 __Korea Institute of Energy Research__, Daejeon, Republic of Korea　　　　2022.9 - Present   
-Energy ICT Convergence Research Department   
+Building Energy Research Department   
+Green Transformation Center (concurrent)   
 _Senior Researcher_
 
 ## EDUCATION
